@@ -33,16 +33,10 @@ grep, sed, awk, whois, munpack, CyberChef, VirusTotal, URLScan.io
 - T1027 Obfuscated Files or Information
 
 ## Screenshots
-screenshots/01-email-body.png
-screenshots/02-header-extract.png
-screenshots/3.png
-screenshots/4.png
-screenshots/5.png
-screenshots/6.png
-screenshots/7.png
-screenshots/8.png
-screenshots/9.png
-screenshots/10.png
-screenshots/11.png
-screenshots/12.png
-screenshots/14.png
+## Screenshots
+
+![Email Body](screenshots/01-email-body.png)
+![Header Extract](screenshots/02-header-extract.png)
+![IOC Extraction](screenshots/3.png)
+![Additional Analysis](screenshots/4.png)
+![CyberChef Decode](screenshots/5.png)
