@@ -1,0 +1,6 @@
+type,value,verdict,source,notes
+ip,45.32.75.31,malicious,received_header,Vultr VPS
+domain,sistemadeinfracao373552,malicious,from_header,No valid TLD
+url,https://www.hotmail.com-pt-br784044166contapremium@dete1-489991573399.southamerica-east1.run.app,malicious,html_body,Cloud Run phishing page
+message_id,1789973032.3095438.929110@sistemadeinfracao373552,suspicious,header,Fake domain
+email,detran@sistemadeinfracao373552,malicious,from_header,DETRAN impersonation
